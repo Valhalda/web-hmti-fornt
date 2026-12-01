@@ -1,6 +1,6 @@
 import axios from "axios";
 
-const BASE_URL = "http://localhost:8000/api";
+const BASE_URL = import.meta.env.VITE_API_URL || "http://localhost:8000/api";
 
 const api = axios.create({
   baseURL: BASE_URL,
@@ -241,7 +241,7 @@ export async function getWorkPrograms(params = {}) {
   const { data } = await api.get("/work-programs", {
     params: {
       ...params,
-      id_user: user.id ? user.id : null,
+      id_user: user?.id ?? null,
     },
   });
   return Array.isArray(data) ? data : data.data || [];

@@ -376,6 +376,12 @@ onMounted(async () => {
 
   if (collectedProkers.length > 0) {
     allPrograms.value = collectedProkers
+  } else {
+    allPrograms.value = initialPrograms
+  }
+
+  if (divisionList.value.length === 0) {
+    divisionList.value = initialDivisions
   }
 
   loading.value = false

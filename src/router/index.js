@@ -115,7 +115,7 @@ const routes = [
   {
     path: "/admin/user_management",
     name: "admin-user_management",
-    component: AdminUserRoles(),
+    component: AdminUserRoles,
     meta: {
       title: "user — SIPMA HMJ",
       requiresAuth: true,

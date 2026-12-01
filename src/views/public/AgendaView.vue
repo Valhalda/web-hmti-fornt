@@ -90,6 +90,7 @@ async function loadData() {
     console.log(loaded_timetable.value);
   } catch (err) {
     console.warn("Error loading divisions data:", err);
+    loaded_timetable.value = calendarItems;
   } finally {
     loading.value = false;
   }
